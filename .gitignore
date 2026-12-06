@@ -1,0 +1,9 @@
+*.exe
+*.dll
+*.bak
+*.pak
+*.db
+*.pssg
+*.zip
+__pycache__/
+*.pyc
